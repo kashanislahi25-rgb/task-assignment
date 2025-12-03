@@ -1,0 +1,26 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+    background: url('https://picsum.photos/1200/500') center/cover;
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    transition: 0.3s ease;
+}
+
+footer {
+    background: #222;
+    color: #fff;
+    padding: 20px;
+}
+
+footer i {
+    margin: 0 10px;
+    font-size: 22px;
+}
